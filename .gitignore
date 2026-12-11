@@ -1,0 +1,24 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter & Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Heavy model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+lightning_logs/

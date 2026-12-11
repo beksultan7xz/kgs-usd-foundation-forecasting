@@ -1,0 +1,19 @@
+project:
+  name: "KGS/USD Zero-Shot Foundation Forecasters Benchmark"
+  target_currency_pair: "USD/KGS"
+  source: "National Bank of the Kyrgyz Republic (nbkr.kg)"
+  report_language: "en" # "en" или "ru"
+
+data:
+  raw_file: "data/raw/nbkr_usd_kgs.xlsx"
+  processed_file: "data/processed/kgs_usd.csv"
+  start_date: "TODO"      # например, "2015-01-01"
+  test_start_date: "TODO" # дата начала тестового окна из препринта
+  end_date: "TODO"        # последняя дата тестового окна
+
+evaluation:
+  horizons: [1, 5, 20]    # торговые дни НБКР (можно оставить [1] или [1, 5])
+  window_type: "expanding"
+  retrain_every_n_days: 20
+  foundation_context_length: 256
+  random_seed: 42
