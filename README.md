@@ -55,4 +55,4 @@ notebooks/                           # 02_classical, 03_gru, 04_foundation, 05_e
 results/                             # Prediction CSVs, final_metrics_table.csv, figures/
 report/manuscript_section.md         # Manuscript section (~1,500 words)
 docs/data_card.md                    # NBKR dataset card (D3)
-docs/handover.md                     # Handover & reproducibility guide (D14)
+docs/A4_I04_handover.md                     # Handover & reproducibility guide (D14)

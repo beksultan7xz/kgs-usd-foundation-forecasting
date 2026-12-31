@@ -14,7 +14,7 @@ This project benchmarks zero-shot time-series foundation models (Amazon Chronos-
 
 | Horizon | Best Model | MAE (KGS) | RMSE (KGS) | DM vs. RW | p-value   |
 | :---- | :---- | ----: | ----: | ----: | ----- |
-| **h \= 1 day (N \= 247\)** | Naive\_RW (TimesFM 2.5 at parity) | 0.00109 (0.00135) | 0.00392 (0.00401) | — (+0.148) | — (0.8824) |
+| **h \= 1 day (N \= 247\)** | Naive\_RW (TimesFM 2.5 at parity) | 0.00109 (0.00135) | 0.00392 (0.00401) | — (+0.148) | — (0.8828) |
 | **h \= 5 days (N \= 243\)** | Naive\_RW (TSFMs at parity) | 0.00220 | 0.00675 | — | — |
 | **h \= 20 days (N \= 228\)** | TimesFM\_2\_5 (-38.1% MAE vs. RW) | 0.00255 | 0.00710 | \-1.241 | 0.2160 |
 
@@ -81,7 +81,7 @@ kgs-usd-foundation-forecasting/
 | Deliverables | Artifact Name | Primary Storage Location   |
 | :---- | :---- | :---- |
 | D1, D2 (Lit), D3 (Data Card) | Proposal, Literature Table, NBKR Data Card | Google Drive (/Proposal, /Literature, /Draft) \+ docs/data\_card.md |
-| D4, D7, D13, D14 | final\_metrics\_table.csv, 300 dpi figures, Release v1.0, docs/handover.md | GitHub: beksultan7xz/kgs-usd-foundation-forecasting |
+| D4, D7, D13, D14 | final\_metrics\_table.csv, 300 dpi figures, Release v1.0, docs/A4_I04_handover.md | GitHub: beksultan7xz/kgs-usd-foundation-forecasting |
 | D5, D11, D12 | Lightning Talk slides, Research Poster (A1 PDF), Final Defense slides | Google Drive (/Slides, /Poster) |
 | D6, D8, D9, D10 | Daily\_Log, Methods draft, Peer-Review checklist, 1,500-word manuscript | Internship Tracking Sheet \+ Google Drive (/Draft) \+ report/manuscript\_section.md |
 
